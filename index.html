@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Profile</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+  .hero { background: linear-gradient(135deg, #0d6efd, #6610f2); color: #fff; padding: 80px 0; }
+  .avatar { width: 160px; height: 160px; border-radius: 50%; background: #fff; color: #0d6efd;
+            display: flex; align-items: center; justify-content: center; font-size: 4rem; font-weight: bold; margin: 0 auto 20px; }
+  section { padding: 50px 0; }
+</style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#nav">
+
+<nav id="nav" class="navbar navbar-expand-md navbar-dark bg-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#top">My Profile</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu"><span class="navbar-toggler-icon"></span></button>
+    <div id="menu" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#labs">Labs</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header id="top" class="hero text-center">
+  <div class="container">
+    <div class="avatar">ก</div>
+    <h1>ชื่อ นามสกุล</h1>
+    <p class="lead">นักศึกษา CP373231 | Web Development</p>
+  </div>
+</header>
+
+<section id="about">
+  <div class="container">
+    <h2 class="mb-4">About Me</h2>
+    <div class="row">
+      <div class="col-md-6">
+        <p>แนะนำตัวเอง: เขียนเกี่ยวกับตนเอง ความสนใจ และเป้าหมายด้านการเรียนที่นี่</p>
+      </div>
+      <div class="col-md-6">
+        <ul class="list-group">
+          <li class="list-group-item"><b>รหัสนักศึกษา:</b> 6xxxxxxxxx</li>
+          <li class="list-group-item"><b>สาขา:</b> วิทยาการคอมพิวเตอร์</li>
+          <li class="list-group-item"><b>งานอดิเรก:</b> ฟังเพลง, เล่นเกม</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="bg-light">
+  <div class="container">
+    <h2 class="mb-4">Skills</h2>
+    <p class="mb-1">HTML / CSS</p>
+    <div class="progress mb-3"><div class="progress-bar" style="width:80%">80%</div></div>
+    <p class="mb-1">JavaScript / jQuery</p>
+    <div class="progress mb-3"><div class="progress-bar bg-success" style="width:65%">65%</div></div>
+    <p class="mb-1">Bootstrap</p>
+    <div class="progress"><div class="progress-bar bg-warning" style="width:70%">70%</div></div>
+  </div>
+</section>
+
+<section id="labs">
+  <div class="container">
+    <h2 class="mb-4">My Lab04</h2>
+    <div class="row g-3">
+      <div class="col-md-4"><div class="card h-100"><div class="card-body"><h5 class="card-title">Lab04-1</h5><p class="card-text">jQuery DOM &amp; Event handler</p><a href="lab04-1.html" class="btn btn-primary">เปิดดู</a></div></div></div>
+      <div class="col-md-4"><div class="card h-100"><div class="card-body"><h5 class="card-title">Lab04-2</h5><p class="card-text">jQuery: นับเลข บวกเลข เลขเฉพาะ ทายเลข</p><a href="lab04-2.html" class="btn btn-primary">เปิดดู</a></div></div></div>
+      <div class="col-md-4"><div class="card h-100"><div class="card-body"><h5 class="card-title">Lab04-3</h5><p class="card-text">Bootstrap grid layout</p><a href="lab04-3.html" class="btn btn-primary">เปิดดู</a></div></div></div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact" class="bg-dark text-white text-center py-4">
+  <div class="container">
+    <p class="mb-1">Email: yourname@kku.ac.th</p>
+    <p class="mb-0">GitHub: github.com/yourusername</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
